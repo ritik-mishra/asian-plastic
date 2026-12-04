@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asian Plastic Industries — PVC Coated Wire Products &amp; Trading Goods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --ink: #0f1c2e;
+      --ink-muted: #5a6578;
+      --accent: #0d7c6d;
+      --accent-hover: #0a6559;
+      --accent-soft: rgba(13, 124, 109, 0.12);
+      --border: #e2e8f0;
+      --shadow: 0 12px 40px rgba(15, 28, 46, 0.08);
+      --radius: 12px;
+      --max: 1120px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(100% - 2rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+  .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .logo:hover {
+      text-decoration: none;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #14b8a6);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      color: var(--ink-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.25rem;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(13, 124, 109, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 2px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3.5rem 0 4rem;
+      background: linear-gradient(180deg, #e8f4f2 0%, var(--bg) 70%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: clamp(2.25rem, 5vw, 3.25rem);
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0 0 1rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+      max-width: 32rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .trust-row strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--ink);
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(145deg, #1a3a4a, #0d7c6d);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-visual-inner {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.75rem;
+      background: linear-gradient(to top, rgba(15, 28, 46, 0.75), transparent 55%);
+      color: #fff;
+    }
+
+    .hero-visual-inner p {
+      margin: 0;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .hero-visual-inner h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 36rem;
+      margin: 0 auto 2.5rem;
+    }
+
+    .section-head h2 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      font-weight: 400;
+      margin: 0 0 0.75rem;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+    }
+
+    .section-head code {
+      font-size: 0.85em;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    /* Audience cards */
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 700px) {
+      .audience-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .audience-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: 0 4px 20px rgba(15, 28, 46, 0.04);
+    }
+
+    .audience-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    .audience-card p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+    }
+
+    .tag-b2b {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .tag-b2c {
+      background: #fef3c7;
+      color: #b45309;
+    }
+
+    .tag-made {
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    .tag-trade {
+      background: #f3e8ff;
+      color: #7c3aed;
+    }
+
+    /* Products */
+    .products {
+      background: var(--surface);
+      border-block: 1px solid var(--border);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .product-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--bg);
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .product-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+
+    .product-thumb {
+      height: 180px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #dfe8ec, #c5d4dc);
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .product-block {
+      margin-bottom: 3rem;
+    }
+
+    .product-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .product-block-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .product-block-title h3 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    .product-block-title p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      flex: 1 1 100%;
+    }
+
+    @media (min-width: 600px) {
+      .product-block-title p {
+        flex: 1 1 auto;
+      }
+    }
+
+    .product-body {
+      padding: 1.15rem;
+    }
+
+    .product-body h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+    }
+
+    .product-body p {
+      margin: 0 0 0.75rem;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .product-meta {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .feature {
+      text-align: center;
+      padding: 1.25rem;
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 0.75rem;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+    }
+
+    .feature h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1rem;
+    }
+
+    .feature p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact */
+    .contact-section {
+      background: linear-gradient(180deg, var(--bg), #e8f0ee);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (max-width: 800px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-info h2 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+      margin: 0 0 1rem;
+    }
+
+    .contact-info p {
+      color: var(--ink-muted);
+      margin: 0 0 1.5rem;
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .contact-list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .contact-list strong {
+      display: inline-block;
+      min-width: 5rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .form-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.25rem;
+    }
+
+    .form-card .form-sub {
+      margin: 0 0 1.5rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .field {
+      margin-bottom: 1.1rem;
+    }
+
+    .field label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .field label .optional {
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .field input.invalid {
+      border-color: #dc2626;
+    }
+
+    .field-hint {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin-top: 0.35rem;
+    }
+
+    .field-error {
+      font-size: 0.8rem;
+      color: #dc2626;
+      margin-top: 0.35rem;
+      display: none;
+    }
+
+    .field.error .field-error {
+      display: block;
+    }
+
+    .form-success {
+      display: none;
+      padding: 1rem;
+      background: var(--accent-soft);
+      border-radius: 8px;
+      color: var(--accent-hover);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .form-success.visible {
+      display: block;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin-top: 0.75rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      background: var(--ink);
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .site-footer .logo {
+      color: #fff;
+    }
+
+    .site-footer a {
+      color: #7dd3c0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">API</span>
+        <span>Asian Plastic Industries</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#manufactured">Our range</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">PVC coated iron wire · Made in-house</span>
+          <h1>Wire products &amp; home essentials that <em>sell</em></h1>
+          <p class="hero-lead">
+            We manufacture PVC-coated iron wire items — bartan stands, tokras, vegetable baskets,
+            radiator jali, cooler back jali, and more. We also supply trusted trading lines like
+            hangers and cloth clips for retailers and households.
+          </p>
+          <div class="hero-actions">
+            <a href="#manufactured" class="btn btn-primary">See our products</a>
+            <a href="#contact" class="btn btn-outline">Bulk enquiry</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>In-house</strong> PVC coating</div>
+            <div><strong>B2B</strong> &amp; retail</div>
+            <div><strong>Custom</strong> sizes on jali</div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="images/hero-wire-products.jpg" alt="Sample: kitchen and wire storage products (replace with your photo)" width="1200" height="900" />
+          <div class="hero-visual-inner">
+            <h2>PVC coated for rust resistance</h2>
+            <p>Strong iron wire core · neat finish · built for daily use</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="audience-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="audience-heading">Who we serve</h2>
+          <p>Hardware shops, automobile accessory dealers, cooler wholesalers, and end customers — we supply at the scale you need.</p>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <span class="tag tag-b2b">Business</span>
+            <h3>Dealers &amp; bulk buyers</h3>
+            <p>Steady grades for radiator jali, cooler back jali, kitchen stands, and tokras. GST billing, repeat-order friendly packing, and sizes suited to your market.</p>
+          </article>
+          <article class="audience-card">
+            <span class="tag tag-b2c">Retail &amp; home</span>
+            <h3>Shops &amp; households</h3>
+            <p>Display-ready baskets and stands plus fast-moving trading items — hangers, saree hangers, and cloth clips — for kirana and home use.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products" aria-labelledby="products-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="products-heading">Our catalogue</h2>
+          <p>Photos below are samples only — swap each file in <code>sample/images/</code> with your own product shots (keep the same file names for an easy update).</p>
+        </div>
+
+        <div id="manufactured" class="product-block">
+          <div class="product-block-title">
+            <h3>Manufactured — PVC coated iron wire</h3>
+            <p>Core range made in our facility with PVC coating for a clean look and longer life.</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/bartan-stand.jpg" alt="Bartan stand — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-made">Manufactured</span>
+                <h3>Bartan stand</h3>
+                <p>Plate and utensil stand for kitchen and shop display; sturdy wire frame with PVC finish.</p>
+                <span class="product-meta">Multiple tiers · bulk packs</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/tokra.jpg" alt="Tokra basket — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-made">Manufactured</span>
+                <h3>Tokra</h3>
+                <p>Classic wire tokra for vegetables, storage, and general shop use.</p>
+                <span class="product-meta">Round &amp; oval options</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/vegetable-basket.jpg" alt="Vegetable basket — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-made">Manufactured</span>
+                <h3>Vegetable basket</h3>
+                <p>Ventilated baskets for fruits and vegetables — popular with mandi and retail.</p>
+                <span class="product-meta">Stackable · easy to clean</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/radiator-jali.jpg" alt="Car radiator jali — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-made">Manufactured</span>
+                <h3>Car radiator jali</h3>
+                <p>Protective front grille mesh for automotive radiator applications; dealer-friendly assortments.</p>
+                <span class="product-meta">Vehicle-fit patterns</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/cooler-jali.jpg" alt="Commercial cooler back jali — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-made">Manufactured</span>
+                <h3>Commercial cooler back jali</h3>
+                <p>Rear guard mesh for desert and commercial air coolers; built for workshop and OEM supply.</p>
+                <span class="product-meta">Standard &amp; custom mesh</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="trading" class="product-block">
+          <div class="product-block-title">
+            <h3>Trading — hangers &amp; accessories</h3>
+            <p>Quality-sourced items we stock for retailers and complement our wire range.</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/cloth-hanger.jpg" alt="Cloth hanger — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-trade">Trading</span>
+                <h3>Cloth hanger</h3>
+                <p>Everyday shirt and dress hangers for wardrobe and garment shops.</p>
+                <span class="product-meta">Assorted packs</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/saree-hanger.jpg" alt="Saree hanger — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-trade">Trading</span>
+                <h3>Saree hanger</h3>
+                <p>Wide-profile hangers to hold sarees and heavy fabrics without creasing.</p>
+                <span class="product-meta">Retail favourite</span>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-thumb">
+                <img src="images/cloth-clips.jpg" alt="Cloth clips — sample image" width="800" height="600" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <span class="tag tag-trade">Trading</span>
+                <h3>Cloth clips</h3>
+                <p>Clothesline and household clips — strong grip, bright colours, high turnover SKU.</p>
+                <span class="product-meta">Bag &amp; card packing</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" aria-labelledby="why-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="why-heading">Why buyers choose us</h2>
+          <p>Trust signals that matter to both procurement teams and individual customers.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon" aria-hidden="true">✓</div>
+            <h3>PVC coating quality</h3>
+            <p>Even coating on iron wire for rust resistance and a retail-ready finish.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon" aria-hidden="true">₹</div>
+            <h3>Competitive pricing</h3>
+            <p>Transparent rates for wholesale and fair MRP for retail.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon" aria-hidden="true">🚚</div>
+            <h3>On-time delivery</h3>
+            <p>Structured logistics for local and regional orders.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon" aria-hidden="true">💬</div>
+            <h3>Responsive support</h3>
+            <p>Quotes for jali patterns, packing, and mixed manufactured + trading orders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <h2 id="contact-heading">Contact us</h2>
+          <p>Tell us what you need — we’ll call you back with availability and pricing. Name and phone are required so we can reach you quickly.</p>
+          <ul class="contact-list">
+            <li><strong>Phone</strong> +91 XXXXX XXXXX</li>
+            <li><strong>Email</strong> info@asianplastic.example</li>
+            <li><strong>Hours</strong> Mon–Sat, 9 AM – 6 PM</li>
+            <li><strong>Address</strong> [Your factory / office address]</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3>Request a callback</h3>
+          <p class="form-sub">We’ll use your details only to respond to this enquiry.</p>
+          <div id="form-success" class="form-success" role="status">
+            Thanks! Your enquiry has been recorded (demo only — wire this to email or WhatsApp later).
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="field" data-field="name">
+              <label for="name">Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your full name" />
+              <p class="field-error">Please enter your name.</p>
+            </div>
+            <div class="field" data-field="phone">
+              <label for="phone">Phone <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="10-digit mobile" inputmode="numeric" />
+              <p class="field-error">Please enter a valid 10-digit phone number.</p>
+            </div>
+            <div class="field" data-field="email">
+              <label for="email">Email <span class="optional">(optional)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@company.com" />
+              <p class="field-error">Please enter a valid email address.</p>
+              <p class="field-hint">Optional — helpful for sending catalogues or quotes.</p>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send enquiry</button>
+            <p class="form-note">This sample form does not send data yet. Next step: connect to Formspree, email API, or your backend.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">API</span>
+        <span>Asian Plastic Industries</span>
+      </a>
+      <p style="margin: 0;">© 2025 Asian Plastic Industries. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("contact-form");
+      var success = document.getElementById("form-success");
+
+      function digitsOnly(value) {
+        return value.replace(/\D/g, "");
+      }
+
+      function isValidPhone(value) {
+        var d = digitsOnly(value);
+        return d.length === 10;
+      }
+
+      function isValidEmail(value) {
+        if (!value.trim()) return true;
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim());
+      }
+
+      function setFieldError(fieldEl, hasError) {
+        fieldEl.classList.toggle("error", hasError);
+        var input = fieldEl.querySelector("input");
+        if (input) input.classList.toggle("invalid", hasError);
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        success.classList.remove("visible");
+
+        var nameEl = form.querySelector('[data-field="name"]');
+        var phoneEl = form.querySelector('[data-field="phone"]');
+        var emailEl = form.querySelector('[data-field="email"]');
+
+        var name = form.name.value.trim();
+        var phone = form.phone.value;
+        var email = form.email.value;
+
+        var ok = true;
+        setFieldError(nameEl, !name);
+        if (!name) ok = false;
+
+        setFieldError(phoneEl, !isValidPhone(phone));
+        if (!isValidPhone(phone)) ok = false;
+
+        setFieldError(emailEl, !isValidEmail(email));
+        if (!isValidEmail(email)) ok = false;
+
+        if (!ok) return;
+
+        success.classList.add("visible");
+        form.reset();
+        nameEl.classList.remove("error");
+        phoneEl.classList.remove("error");
+        emailEl.classList.remove("error");
+      });
+    })();
+  </script>
+</body>
+</html>
