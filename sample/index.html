@@ -4,6 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Asian Plastic Industries — PVC Coated Wire Products &amp; Trading Goods</title>
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("api-theme");
+        var dark =
+          stored === "dark" ||
+          (stored !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (dark) document.documentElement.setAttribute("data-theme", "dark");
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
@@ -16,10 +27,54 @@
       --accent: #0d7c6d;
       --accent-hover: #0a6559;
       --accent-soft: rgba(13, 124, 109, 0.12);
+      --accent-on: #ffffff;
       --border: #e2e8f0;
       --shadow: 0 12px 40px rgba(15, 28, 46, 0.08);
+      --header-bg: rgba(255, 255, 255, 0.92);
+      --hero-top: #e8f4f2;
+      --contact-bottom: #e8f0ee;
+      --thumb-bg: linear-gradient(160deg, #dfe8ec, #c5d4dc);
+      --footer-bg: #0f1c2e;
+      --footer-text: rgba(255, 255, 255, 0.75);
+      --footer-link: #7dd3c0;
       --radius: 12px;
       --max: 1120px;
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #101820;
+      --surface: #1a2533;
+      --ink: #e8eef5;
+      --ink-muted: #94a3b8;
+      --accent: #2dd4bf;
+      --accent-hover: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --accent-on: #ffffff;
+      --border: #2d3d52;
+      --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+      --header-bg: rgba(26, 37, 51, 0.92);
+      --hero-top: #152a28;
+      --contact-bottom: #121c22;
+      --thumb-bg: linear-gradient(160deg, #243040, #1a2533);
+      --footer-bg: #0a0f14;
+      --footer-text: rgba(255, 255, 255, 0.7);
+      --footer-link: #5eead4;
+    }
+
+    html[data-theme="dark"] .tag-b2b {
+      background: rgba(99, 102, 241, 0.2);
+      color: #a5b4fc;
+    }
+
+    html[data-theme="dark"] .tag-b2c {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+    }
+
+    html[data-theme="dark"] .tag-trade {
+      background: rgba(139, 92, 246, 0.2);
+      color: #c4b5fd;
     }
 
     *,
@@ -61,11 +116,11 @@
     }
 
     /* Header */
-  .site-header {
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.92);
+      background: var(--header-bg);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -138,15 +193,31 @@
       transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
     }
 
+    a.btn-primary,
+    button.btn-primary,
     .btn-primary {
       background: var(--accent);
-      color: #fff;
+      color: var(--accent-on);
       box-shadow: 0 4px 14px rgba(13, 124, 109, 0.35);
     }
 
+    html[data-theme="dark"] .btn-primary {
+      box-shadow: 0 4px 14px rgba(45, 212, 191, 0.25);
+    }
+
+    a.btn-primary:hover,
+    button.btn-primary:hover,
     .btn-primary:hover {
       background: var(--accent-hover);
+      color: var(--accent-on);
       transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    .nav a.btn-primary,
+    .nav a.btn-primary:hover {
+      color: var(--accent-on);
+      text-decoration: none;
     }
 
     .btn-outline {
@@ -160,10 +231,41 @@
       color: var(--accent);
     }
 
+    .theme-toggle {
+      padding: 0.5rem 0.85rem;
+      font-size: 1.05rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .theme-toggle .theme-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-left: 0.35rem;
+    }
+
+  @media (max-width: 520px) {
+      .theme-toggle .theme-label {
+        display: none;
+      }
+    }
+
+    .theme-toggle .theme-icon-moon {
+      display: none;
+    }
+
+    html[data-theme="dark"] .theme-toggle .theme-icon-sun {
+      display: none;
+    }
+
+    html[data-theme="dark"] .theme-toggle .theme-icon-moon {
+      display: inline;
+    }
+
     /* Hero */
     .hero {
       padding: 3.5rem 0 4rem;
-      background: linear-gradient(180deg, #e8f4f2 0%, var(--bg) 70%);
+      background: linear-gradient(180deg, var(--hero-top) 0%, var(--bg) 70%);
     }
 
     .hero-grid {
@@ -393,7 +495,7 @@
     .product-thumb {
       height: 180px;
       overflow: hidden;
-      background: linear-gradient(160deg, #dfe8ec, #c5d4dc);
+      background: var(--thumb-bg);
     }
 
     .product-thumb img {
@@ -508,7 +610,7 @@
 
     /* Contact */
     .contact-section {
-      background: linear-gradient(180deg, var(--bg), #e8f0ee);
+      background: linear-gradient(180deg, var(--bg), var(--contact-bottom));
     }
 
     .contact-grid {
@@ -644,6 +746,10 @@
       display: block;
     }
 
+    html[data-theme="dark"] .form-success.visible {
+      color: var(--accent-hover);
+    }
+
     .form-note {
       font-size: 0.8rem;
       color: var(--ink-muted);
@@ -654,8 +760,8 @@
     .site-footer {
       padding: 2rem 0;
       border-top: 1px solid var(--border);
-      background: var(--ink);
-      color: rgba(255, 255, 255, 0.75);
+      background: var(--footer-bg);
+      color: var(--footer-text);
       font-size: 0.9rem;
     }
 
@@ -672,7 +778,7 @@
     }
 
     .site-footer a {
-      color: #7dd3c0;
+      color: var(--footer-link);
     }
   </style>
 </head>
@@ -687,6 +793,12 @@
         <a href="#manufactured">Our range</a>
         <a href="#why-us">Why Us</a>
         <a href="#contact">Contact</a>
+        <button type="button" class="btn btn-outline theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
+          <span class="theme-label theme-label-to-dark">Dark</span>
+          <span class="theme-label theme-label-to-light" hidden>Light</span>
+        </button>
         <a href="#contact" class="btn btn-primary">Get a quote</a>
       </nav>
     </div>
@@ -946,6 +1058,41 @@
 
   <script>
     (function () {
+      var root = document.documentElement;
+      var themeToggle = document.getElementById("theme-toggle");
+      var labelDark = themeToggle.querySelector(".theme-label-to-dark");
+      var labelLight = themeToggle.querySelector(".theme-label-to-light");
+
+      function isDark() {
+        return root.getAttribute("data-theme") === "dark";
+      }
+
+      function syncThemeUi() {
+        var dark = isDark();
+        themeToggle.setAttribute("aria-pressed", dark ? "true" : "false");
+        themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+        labelDark.hidden = dark;
+        labelLight.hidden = !dark;
+      }
+
+      themeToggle.addEventListener("click", function () {
+        var dark = !isDark();
+        if (dark) {
+          root.setAttribute("data-theme", "dark");
+          try {
+            localStorage.setItem("api-theme", "dark");
+          } catch (e) {}
+        } else {
+          root.removeAttribute("data-theme");
+          try {
+            localStorage.setItem("api-theme", "light");
+          } catch (e) {}
+        }
+        syncThemeUi();
+      });
+
+      syncThemeUi();
+
       var form = document.getElementById("contact-form");
       var success = document.getElementById("form-success");
 
